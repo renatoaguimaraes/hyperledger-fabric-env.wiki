@@ -22,7 +22,7 @@ Ledger is constructed by the ordering service as a totally ordered hashchain of 
 
 **Client** or **submitting-client**: a client that submits an actual transaction-invocation to the endorsers, and broadcasts transaction-proposals to the ordering service.
 
-**Peer**: a node that commits transactions and maintains the state and a copy of the ledger (see Sec, 1.2). Besides, peers can have a special endorser role.
+**Peer**: a node that commits transactions and maintains the state and a copy of the ledger. Besides, peers can have a special endorser role.
 
 **Ordering-service-node or orderer**: a node running the communication service that implements a delivery guarantee, such as atomic or total order broadcast.
 
